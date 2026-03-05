@@ -51,7 +51,7 @@ Behavioral: How objects communicate (e.g., Observer, Strategy).
 Phase 5: Modern Java OOP
 Java has evolved. To be "current," you need to understand how OOP interacts with newer features:
 
-Interfaces with Default Methods: Since Java 8, interfaces can have logic.
+Interfaces with Default Methods: Since Java 8, interfaces can have logic
 
 Records: A modern, concise way to create data-transfer objects (Java 14+).
 
